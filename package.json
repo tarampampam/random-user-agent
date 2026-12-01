@@ -32,7 +32,7 @@
     "randexp": "^0.6.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.5",
+    "react-router-dom": "^7.18.7",
     "ua-parser-js": "^2.0.10"
   },
   "devDependencies": {
